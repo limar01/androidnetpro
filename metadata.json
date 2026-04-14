@@ -1,0 +1,6 @@
+{
+  "name": "Android NetMaster Pro",
+  "description": "A technical implementation guide and code repository for a native Android load balancer and failover controller using Linux routing and Kotlin services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
